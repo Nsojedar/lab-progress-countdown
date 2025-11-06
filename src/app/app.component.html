@@ -1,0 +1,11 @@
+<h2>Prueba de componentes</h2>
+
+<app-progress-bar [progress]="progress"></app-progress-bar>
+
+<br>
+
+<app-countdown
+  [start]="countdownStart"
+  (tick)="onTick($event)"
+  (finished)="onFinished()">
+</app-countdown>
